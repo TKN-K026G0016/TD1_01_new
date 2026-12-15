@@ -102,7 +102,7 @@ struct DataShootLaser {
 	//テレポート終了から射撃開始までの時間
 	Timer readyShootTimer = { 120, 0 };
 	//射撃準備中の回転速度
-	float rotatateSpeedReadyShoot = 0.05f;
+	float rotatateSpeedReadyShoot = 0.03f;
 	//射撃準備中の狙いのずれ
 	float targetThetaOffset = ToFloat(M_PI) / 10.0f;
 
@@ -119,10 +119,10 @@ struct DataShootLaser {
 	//現在の回転速度
 	float nowRotateSpeed = 0.0f;
 	//回転速度の加速度
-	float rotateAccelerationSpeed = 0.0003f;
+	float rotateAccelerationSpeed = 0.0002f;
 	float rotateAccelerationSpeedFirst = 0.0002f;
 	//回転速度の上限
-	float rotateSpeedMax = 0.05f;
+	float rotateSpeedMax = 0.03f;
 	//現在の回転角
 	float nowRotateTheta = 0.0f;
 	//回転角の上限
@@ -608,5 +608,6 @@ void TriggerBossEnemySpawnEffect(void) {
 	bossEnemy.scale = kScaleMax;
 	bossEnemy.alpha = kAlphaMin;
 }
+BossEnemy* boss;
 
 #pragma endregion

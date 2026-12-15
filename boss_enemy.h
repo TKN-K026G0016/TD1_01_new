@@ -31,8 +31,8 @@ struct BossEnemy {
 
 	//当たり判定の大きさ
 	float hitRadius =	128.0f;
-	int remainLife = 2400;
-	int remainLifeMax = 2400;
+	int remainLife = 2000;
+	int remainLifeMax = 2000;
 
 	//<移動関係>
 	// 視界

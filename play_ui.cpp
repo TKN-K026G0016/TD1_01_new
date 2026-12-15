@@ -204,15 +204,15 @@ struct ShockComboIcon {
 	float gaugeRate = 0.0f;
 
 	//アイコン座標
-	Vector2 pos = { 1120, 580 };
+	Vector2 pos = { 1120, 380 };
 	Vector2 size = { 160, 80 };
 
 
 	float easingT = 0.0f;
 	float easingSpeed = 0.05f;
 
-	Vector2 startPos = { 1160, 550 };
-	Vector2 endPos = { 1160, 800 };
+	Vector2 startPos = { 1160, 500 };
+	Vector2 endPos = { 1160, 750 };
 
 	//前のコンボを見せている状態
 	bool isShowPreCombo = false;
@@ -227,7 +227,7 @@ struct ShockComboIcon {
 };
 ShockComboIcon comboIcon;
 
-constexpr int kStartViewCombo = 100;
+constexpr int kStartViewCombo = 50;
 constexpr int kStartDisplayEffectCombo = 50;
 
 #pragma endregion

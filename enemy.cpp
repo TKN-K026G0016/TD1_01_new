@@ -195,7 +195,7 @@ static EnemyBomb enemyBomb[kEnemyBombLimit];
 struct EnemyBombData {
 	Vector2 size = { 128, 128 };
 
-	int hpMax = 60;
+	int hpMax = 40;
 	//当たり判定の大きさ
 	float hitRadius = 64.0f;
 
@@ -234,7 +234,7 @@ static EnemySniper enemySniper[kEnemySniperLimit];
 struct EnemySniperData {
 	Vector2 size = { 64, 64 };
 
-	int hpMax = 60;
+	int hpMax = 40;
 	float hitRadius = 20.0f;
 
 	//攻撃のスパン
